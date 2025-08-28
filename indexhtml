@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GDF BOOKINGS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a1a, #3a3a3a);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .container {
+      max-width: 500px;
+      margin: auto;
+      padding: 20px;
+    }
+    .logo {
+      width: 180px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    p {
+      font-size: 16px;
+      margin-bottom: 30px;
+      opacity: 0.8;
+    }
+    .link {
+      display: block;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 14px;
+      margin: 8px 0;
+      border-radius: 12px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+    .link:hover {
+      background: #fff;
+      color: #111;
+      transform: scale(1.05);
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="GDF Bookings Logo" class="logo">
+    <h1>🎶 GDF BOOKINGS 🎶</h1>
+    <p>Conectando você aos melhores artistas da cena eletrônica</p>
+
+    <!-- DJs -->
+    <a href="https://www.instagram.com/prodelic.music?igsh=NXozcmFpcDVoMGRr" class="link">🇨🇭 Prodelic — Forest</a>
+    <a href="https://www.instagram.com/reverencelive?igsh=b2pxaTg0YTlqaW1u" class="link">🇧🇷 Reverence — Fullon Morning</a>
+    <a href="https://www.instagram.com/uranium.music?igsh=MXZ5aDgwaWN1MWt0dg==" class="link">🇮🇱 Uranium — Progressive</a>
+    <a href="https://www.instagram.com/fatalitytranceoficial/" class="link">🇧🇷 Fatality — Hitech</a>
+    <a href="https://www.instagram.com/laud.mp3?igsh=MTI0eTBmcXZqeGNwag==" class="link">🇧🇷 Laud — Hard Psy</a>
+    <a href="https://www.instagram.com/archermusic_?igsh=ZzU5aG4zNDV1anN0" class="link">🇧🇷 Archer — Progressive</a>
+    <a href="https://www.instagram.com/khaosbr.music?igsh=enVoeWF4NjJpZmxi" class="link">🇧🇷 Khaos — Progressive</a>
+    <a href="https://www.instagram.com/ciborgmusicbr?igsh=MWN4eWxidDE3Z2Jvdw==" class="link">🇧🇷 Ciborg — Progressive Trance</a>
+    <a href="https://www.instagram.com/orum_music?igsh=aWVtN3NwOGg4ZTAy" class="link">🇧🇷 Orum — Progressive</a>
+    <a href="https://www.instagram.com/o.xaoz?igsh=Y2R2amF1NWp6aXZr" class="link">🇧🇷 Xaoz — Progressive</a>
+    <a href="https://www.instagram.com/spacehemp?igsh=MTB4MHAxNGE1M3FpaQ==" class="link">🇧🇷 Space Hemp — Psytechno/Dark/Minimal</a>
+    <a href="https://www.instagram.com/hodzdavid_?igsh=NDhhY3djcHppOTdu" class="link">🇮🇱 🇧🇷 Hodz — Progressive</a>
+    <a href="https://www.instagram.com/cs.goa?igsh=NHViYzE1aHliMGVm" class="link">🇧🇷 CsGoa — Goa Trance</a>
+    <a href="https://www.instagram.com/mindfluxwav?igsh=MWM2NW5sbTF0dXI0Mw==" class="link">🇧🇷 MindFlux — Fullon Groove</a>
+
+    <!-- Contato -->
+    <a href="https://wa.me/5519991746957" class="link">📲 Contratações via WhatsApp</a>
+
+    <div class="footer">© 2025 GDF BOOKINGS</div>
+  </div>
+</body>
+</html>
